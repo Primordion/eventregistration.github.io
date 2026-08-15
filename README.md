@@ -1,1 +1,2 @@
 # eventregistration.github.io
+This project is a short, one-purpose website that serves as a sign-up form for an event, where the user inputs their name, how many tickets they would like to purchase, and what kind of ticket they are purchasing (standard or VIP). There is no actual event; this is simply to demonstrate defensive coding for if a user, say, attempts to purchase -1.5 tickets or just doesn't purchase any tickets at all. In order to run the project, simply go to the live GitHub Pages link listed in the repository.
